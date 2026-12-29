@@ -89,4 +89,4 @@ theorem ker_inf_powRange_eq (T : M →ₗ[R] M) {n : ℕ}
   intro m hm
   rw [powRange_stabilises T h m hm]
 
-end SpectralTheory
+end SpectralTheory.Drazin.PowerRangeStabilisation

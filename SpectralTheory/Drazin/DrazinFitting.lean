@@ -278,4 +278,4 @@ theorem drazin_of_fitting (a : A)
 theorem drazin_iff_fitting (a : A) : FittingCriterion a :=
   ⟨fitting_of_drazin a, drazin_of_fitting a⟩
 
-end SpectralTheory
+end SpectralTheory.Drazin.DrazinFitting

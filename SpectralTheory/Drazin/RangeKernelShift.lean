@@ -68,4 +68,4 @@ theorem map_ker_pow_le (T : M →ₗ[R] M) (k n : ℕ) :
   rw [map_pow_ker_pow]
   exact inf_le_right
 
-end SpectralTheory
+end SpectralTheory.Drazin.RangeKernelShift

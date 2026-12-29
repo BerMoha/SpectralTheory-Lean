@@ -56,4 +56,4 @@ theorem drazin_mul_of_drazin (a b : A) (ha : IsDrazinInvertible a) (hb : IsDrazi
               show k + m + 1 - 1 = k + m by omega]
       _ = (a * b) ^ (k + m) := by ring
 
-end SpectralTheory
+end SpectralTheory.Drazin.DrazinMulCommutative

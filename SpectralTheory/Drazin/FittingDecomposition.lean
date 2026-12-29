@@ -117,4 +117,4 @@ theorem fitting_decomposition (T : M →ₗ[R] M) {n : ℕ}
     rw [Submodule.mem_bot, ← hy]
     exact LinearMap.mem_ker.mp hy2
 
-end SpectralTheory
+end SpectralTheory.Drazin.FittingDecomposition

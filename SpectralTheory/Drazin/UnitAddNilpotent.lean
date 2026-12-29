@@ -48,4 +48,4 @@ theorem unit_add_nilpotent (u n : A) (hu : IsUnit u) (hn : IsNilpotentElem n)
   rw [hfac]
   exact (Units.isUnit v).mul h1w
 
-end SpectralTheory
+end SpectralTheory.Drazin.UnitAddNilpotent

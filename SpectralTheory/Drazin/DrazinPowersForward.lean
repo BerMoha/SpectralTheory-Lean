@@ -81,4 +81,4 @@ theorem drazin_powers_of_drazin (a : A) (n : ℕ) (hn : 0 < n) (ha : IsDrazinInv
       _ = a ^ (n * k) := by rw [show n * (k + 1) - n = n * k by rw [Nat.mul_succ]; omega]
       _ = (a ^ n) ^ k := by rw [pow_mul]
 
-end SpectralTheory
+end SpectralTheory.Drazin.DrazinPowersForward

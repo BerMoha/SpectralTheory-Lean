@@ -165,4 +165,4 @@ theorem drazin_add_of_zero_product (a1 a2 : A) (ha1 : IsDrazinInvertible a1)
       abel
     rw [h3, hs1, hs2]
 
-end SpectralTheory
+end SpectralTheory.Drazin.DrazinSumZeroProduct

@@ -35,4 +35,4 @@ theorem nilpotent_geometric (ha : IsNilpotentElem a) {x : A} (hx : x * a = a * x
   have hpow : (x * a) ^ n = 0 := by rw [hcomm.mul_pow n, h0, mul_zero]
   rw [mul_neg_geom_sum, hpow, sub_zero]
 
-end SpectralTheory
+end SpectralTheory.Drazin.NilpotentQuasinilpotent
