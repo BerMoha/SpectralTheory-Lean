@@ -5,6 +5,14 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — nilpotent / quasinilpotent).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *On the p-invertibility in rings and Banach algebras*
+(Aequationes Math. 96 (2022), 1125-1140), Section 2, Definition 2.4 :
+
+$N(A) \subset QN(A)$: a nilpotent element is quasinilpotent.
 -/
 namespace SpectralTheory.Drazin.NilpotentQuasinilpotent
 

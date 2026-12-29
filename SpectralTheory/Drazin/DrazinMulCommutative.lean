@@ -5,6 +5,18 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — commutation de l'inverse de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+## Enonce (LaTeX)
+
+M. Berkani, *B-Fredholm elements in rings and algebras*, Proposition 2(ii) :
+
+Let $a_1, a_2$ be B-Fredholm elements in $A$ modulo $J$.
+If $a_1 a_2 - a_2 a_1 \in J$, then $a_1 a_2$ is a B-Fredholm element in $A$
+modulo $J$.
+
+(Dans un anneau commutatif : le produit de deux elements Drazin-inversibles est
+Drazin-inversible, avec inverse de Drazin le produit des inverses de Drazin et
+index la somme des indices.)
 -/
 namespace SpectralTheory.Drazin.DrazinMulCommutative
 

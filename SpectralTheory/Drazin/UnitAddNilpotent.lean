@@ -5,6 +5,15 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — 1 + nilpotent est inversible).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+Classical ring-theoretic fact, used in
+M. Berkani, *On the p-invertibility in rings and Banach algebras*
+(Aequationes Math. 96 (2022), 1125-1140), Section 2 :
+
+A unit plus a commuting nilpotent element is a unit.
 -/
 namespace SpectralTheory.Drazin.UnitAddNilpotent
 

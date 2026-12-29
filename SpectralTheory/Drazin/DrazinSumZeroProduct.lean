@@ -5,6 +5,15 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — inverse de Drazin d'un produit nul).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *B-Fredholm elements in rings and algebras*
+(Publ. Math. Debrecen 92/1-2 (2018), 171-181), Section 2, Proposition 2(i) :
+
+If $a_1 a_2 = a_2 a_1 = 0$ and $a_1, a_2$ are Drazin invertible,
+then $a_1 + a_2$ is Drazin invertible.
 -/
 namespace SpectralTheory.Drazin.DrazinSumZeroProduct
 

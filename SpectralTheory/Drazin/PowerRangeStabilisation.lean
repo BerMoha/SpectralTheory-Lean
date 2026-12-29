@@ -5,6 +5,17 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — stabilisation des images des puissances).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *Restriction of an operator to the range of its powers*
+(Studia Mathematica, 2000) :
+
+The chain $R(T^{n+1}) \subseteq R(T^n)$ stabilises at $n$ if and only if
+the restriction $T_n$ of $T$ to $R(T^n)$ is onto; the degree of stable
+iteration $\operatorname{dis}(T)$ is the least $n$ such that
+$R(T^n) \cap N(T) \subseteq R(T^m) \cap N(T)$ (for $m \ge n$).
 -/
 namespace SpectralTheory.Drazin.PowerRangeStabilisation
 

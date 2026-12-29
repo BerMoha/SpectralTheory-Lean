@@ -5,6 +5,13 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — decalage image/noyau).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *On semi-B-Fredholm operators* / *Topological uniform descent* :
+
+$T^k\bigl(N(T^{n+k})\bigr) = R(T^k) \cap N(T^n)$.
 -/
 set_option maxHeartbeats 1000000
 

@@ -5,6 +5,15 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — decomposition de Fitting).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *B-Fredholm elements in rings and algebras*, Proposition 1 :
+
+$A = a^n A \oplus N(a^n)$ with $N(a^n) = \{ x \in A \mid a^n x = 0 \}$,
+and the decomposition carries the two idempotents $p, q$ with
+$e = p + q$, $pq = qp = 0$, $A = pA \oplus qA$.
 -/
 namespace SpectralTheory.Drazin.FittingDecomposition
 

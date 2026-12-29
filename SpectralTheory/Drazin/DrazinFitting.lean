@@ -5,6 +5,18 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — critere de decomposition de Fitting pour l'inversibilite de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *B-Fredholm elements in rings and algebras*, Proposition 1 :
+
+Let $A$ be a ring with a unit $e$, and let $a \in A$. Then $a$ is
+Drazin invertible in $A$ if and only if there exists a non null positive
+integer $n$ such that $A = a^n A \oplus N(a^n)$, where
+$N(a^n) = \{ x \in A \mid a^n x = 0 \}$.
+In this case there exist two idempotents $p, q$ such that $e = p + q$,
+$pq = qp = 0$ and $A = pA \oplus qA$.
 -/
 /-!
 # Fitting criterion for Drazin invertibility (ring level)

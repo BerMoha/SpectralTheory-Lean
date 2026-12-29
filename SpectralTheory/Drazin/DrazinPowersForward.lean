@@ -5,6 +5,15 @@ import Mathlib
 
 Theoreme de M. Berkani (Drazin — puissances de l'inverse de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
+
+
+## Enonce (LaTeX)
+
+M. Berkani, *B-Fredholm elements in rings and algebras*, Theorem 3 :
+
+The set of B-Fredholm elements in $A$ modulo $J$ is a regularity
+(in the sense of Mueller): $a$ belongs to the set if and only if $a^n$
+belongs to it for every $n \ge 1$.
 -/
 namespace SpectralTheory.Drazin.DrazinPowersForward
 
