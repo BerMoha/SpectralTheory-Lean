@@ -28,7 +28,7 @@ theorem nilpotent_isQuasinilpotent (a : A) (ha : IsNilpotentElem a) : IsQuasinil
   · rw [geom_sum_mul_neg, hpow, sub_zero]
 
 /-- The inverse of `1 - x * a` is the finite geometric sum `∑_{k<n} (x*a)^k`. -/
-theorem nilpotent_geometric (ha : IsNilpotentElem a) {x : A} (hx : x * a = a * x)
+theorem nilpotent_geometric (_ha : IsNilpotentElem a) {x : A} (hx : x * a = a * x)
     {n : ℕ} (h0 : a ^ n = 0) :
     (1 - x * a) * (Finset.sum (Finset.range n) fun k => (x * a) ^ k) = 1 := by
   have hcomm : Commute x a := (commute_iff_eq x a).mpr hx

@@ -38,7 +38,7 @@ theorem drazin_eq_pow_mul (a b : A) (hb : b * a * b = b) (hc : a * b = b * a)
 
 /-- The Drazin inverse as `b = a ^ k * b ^ (k+1)` at the Drazin index `k`. -/
 theorem drazin_eq_pow_mul_pow (a b : A) (k : ℕ) (hk : 0 < k) (hb : b * a * b = b)
-    (hc : a * b = b * a) (hp : a ^ (k + 1) * b = a ^ k) : b = a ^ k * b ^ (k + 1) := by
+    (hc : a * b = b * a) (_hp : a ^ (k + 1) * b = a ^ k) : b = a ^ k * b ^ (k + 1) := by
   have hcomm : Commute b a := (commute_iff_eq b a).mpr hc.symm
   have hidem : (a * b) * (a * b) = a * b := by
     calc (a * b) * (a * b) = a * (b * a * b) := by noncomm_ring
