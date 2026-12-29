@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # RangeKernelShift
 
 Theoreme de M. Berkani (Drazin — decalage image/noyau).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 set_option maxHeartbeats 1000000
 
 namespace SpectralTheory.Drazin.RangeKernelShift

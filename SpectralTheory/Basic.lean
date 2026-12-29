@@ -1,3 +1,5 @@
+import Mathlib
+
 /-!
 # SpectralTheory
 
@@ -8,9 +10,6 @@ B-Weyl), and their applications.
 Status: scaffold. The example lemma below keeps the build green; the
 mathematics goes here, module by module, with no `sorry`.
 -/
-
-import Mathlib
-
 namespace SpectralTheory
 
 /-- The scaffold compiles — the mathematics is yours to write. -/

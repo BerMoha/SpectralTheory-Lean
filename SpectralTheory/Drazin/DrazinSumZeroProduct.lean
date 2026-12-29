@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # DrazinSumZeroProduct
 
 Theoreme de M. Berkani (Drazin — inverse de Drazin d'un produit nul).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.DrazinSumZeroProduct
 
 variable {A : Type*} [Ring A]

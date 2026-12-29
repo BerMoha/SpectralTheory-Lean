@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # DrazinPowersForward
 
 Theoreme de M. Berkani (Drazin — puissances de l'inverse de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.DrazinPowersForward
 
 variable {A : Type*} [Ring A]

@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # DrazinFitting
 
 Theoreme de M. Berkani (Drazin — critere de decomposition de Fitting pour l'inversibilite de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 /-!
 # Fitting criterion for Drazin invertibility (ring level)
 

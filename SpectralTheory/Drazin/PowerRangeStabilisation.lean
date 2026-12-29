@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # PowerRangeStabilisation
 
 Theoreme de M. Berkani (Drazin — stabilisation des images des puissances).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.PowerRangeStabilisation
 
 variable {R M : Type*} [Ring R] [AddCommGroup M] [Module R M]

@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # NilpotentQuasinilpotent
 
 Theoreme de M. Berkani (Drazin — nilpotent / quasinilpotent).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.NilpotentQuasinilpotent
 
 variable {A : Type*} [Ring A]

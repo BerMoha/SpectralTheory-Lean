@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # DrazinMulCommutative
 
 Theoreme de M. Berkani (Drazin — commutation de l'inverse de Drazin).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.DrazinMulCommutative
 
 variable {A : Type*} [CommRing A]

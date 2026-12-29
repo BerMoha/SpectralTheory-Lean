@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # UnitAddNilpotent
 
 Theoreme de M. Berkani (Drazin — 1 + nilpotent est inversible).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.UnitAddNilpotent
 
 variable {A : Type*} [Ring A]

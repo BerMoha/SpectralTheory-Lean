@@ -1,12 +1,11 @@
+import Mathlib
+
 /-!
 # FittingDecomposition
 
 Theoreme de M. Berkani (Drazin — decomposition de Fitting).
 Prouve en Lean 4 + Mathlib — aucun `sorry`, aucune axiome supplementaire.
 -/
-
-import Mathlib
-
 namespace SpectralTheory.Drazin.FittingDecomposition
 
 variable {R M : Type*} [Ring R] [AddCommGroup M] [Module R M]
