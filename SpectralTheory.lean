@@ -1,1 +1,11 @@
 import SpectralTheory.Basic
+
+import SpectralTheory.Drazin.DrazinFitting
+import SpectralTheory.Drazin.DrazinMulCommutative
+import SpectralTheory.Drazin.DrazinPowersForward
+import SpectralTheory.Drazin.DrazinSumZeroProduct
+import SpectralTheory.Drazin.FittingDecomposition
+import SpectralTheory.Drazin.NilpotentQuasinilpotent
+import SpectralTheory.Drazin.PowerRangeStabilisation
+import SpectralTheory.Drazin.RangeKernelShift
+import SpectralTheory.Drazin.UnitAddNilpotent

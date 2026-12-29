@@ -10,8 +10,8 @@ essentiels (Fredholm, Weyl, B-Weyl) et leurs applications.
 
 ## Status / État
 
-Scaffold — the build is green, the theorems are being written.
-*Échafaudage — le build est vert, les théorèmes restent à écrire.*
+Le premier domaine est écrit : **Drazin** (9 modules, aucun `sorry`).
+First domain is written: **Drazin** (9 modules, no `sorry`).
 
 ## Build / Compiler
 
@@ -22,8 +22,25 @@ lake build
 
 ## Layout / Structure
 
-- `SpectralTheory.lean` — root module / module racine.
+- `SpectralTheory.lean` — root module / module racine (imports).
 - `SpectralTheory/Basic.lean` — first module / premier module.
+- `SpectralTheory/Drazin/` — Drazin inverses, Fitting decomposition, idempotents.
+
+## Theorems proved / Théorèmes prouvés
+
+### Drazin (`SpectralTheory/Drazin/`)
+
+| Module | Statement / Énoncé |
+|---|---|
+| `DrazinFitting.lean` | Fitting decomposition criterion for Drazin invertibility in a ring |
+| `DrazinMulCommutative.lean` | commutativity of the Drazin inverse |
+| `DrazinPowersForward.lean` | powers of the Drazin inverse |
+| `FittingDecomposition.lean` | Fitting decomposition |
+| `DrazinSumZeroProduct.lean` | Drazin inverse of a zero product |
+| `UnitAddNilpotent.lean` | `1 + nilpotent` is invertible |
+| `PowerRangeStabilisation.lean` | stabilisation of the ranges of powers |
+| `RangeKernelShift.lean` | range / kernel shift |
+| `NilpotentQuasinilpotent.lean` | nilpotent / quasinilpotent |
 
 ## Contributing / Contribuer
 
